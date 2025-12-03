@@ -1,0 +1,58 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables and common binary names
+*.exe
+*.out
+a.out
+main
+
+# Build directories
+/build/
+bin/
+dist/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Linker / archive
+*.a
+*.so
+*.dylib
+*.dll
+
+# Coverage / profiling
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Sanitizer / sanitizer outputs
+sanitize.out
+
+# Editor/temp files
+*~
+*.swp
+*.swo
+*.tmp
+*.log
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+
+# VSCode - ignore all but keep settings.json if you want to track it
+.vscode/*
+!.vscode/settings.json
+
+# Misc
+tags
+*.tgz
+*.zip
+
+# unnecessary txt files
+*puzzle.txt
